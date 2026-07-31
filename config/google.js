@@ -2,7 +2,7 @@ const { google } = require('googleapis');
 const fs = require('fs');
 const path = require('path');
 
-const CALLBACK_URL = process.env.GOOGLE_CALLBACK_URL || 'http://localhost:3000/admin/google/callback';
+const CALLBACK_URL = process.env.LOCAL_REDIRECT_URI || 'http://localhost:6574/admin/google/callback';
 
 let clientId, clientSecret;
 

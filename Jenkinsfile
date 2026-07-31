@@ -1,4 +1,4 @@
-pipeline {
+ pipeline {
     agent any
     environment {
         APP_NAME = 'airhire'

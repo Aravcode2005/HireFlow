@@ -1329,7 +1329,7 @@
           fetch(linkedinForm.action, { method: 'POST' })
             .then(function (res) {
               if (!res.ok) throw new Error('Request failed');
-              window.location.href = "http://airehire.ap-south-1.elasticbeanstalk.com:6080/vnc.html?quality=1&compression=9&resize=scale&autoconnect=true";
+              window.location.href = "http://airehire.ap-south-1.elasticbeanstalk.com/vnc.html?quality=1&compression=9&resize=scale&autoconnect=true";
             })
             .catch(function (err) {
               console.error('Failed to start LinkedIn connect session:', err);

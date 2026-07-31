@@ -178,7 +178,7 @@ exports.postAdminSingin = async (req, res, next) => {
                         path: '/'
                     })
                     console.log("User is Logged in" + req.session.admin);
-                    return res.redirect(`/admin/${req.session.adminName}`);
+                    return res.redirect(`/admin/${req.session.username}`);
                 }
                 catch (error) {
                     console.error(error);
