@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="assets/banner.svg" width="100%" alt="AirHire (HireFlow): recruitment operations on autopilot"/>
+
 # AirHire
 
 **A recruitment-operations platform combining admin onboarding, AI-assisted job content, browser-driven LinkedIn posting, Gmail candidate screening, and cloud delivery infrastructure.**
@@ -8,6 +12,10 @@
 [![Redis](https://img.shields.io/badge/Redis-OTP%20%7C%20State-DC382D?logo=redis&logoColor=white)](https://redis.io/)
 [![Playwright](https://img.shields.io/badge/Playwright-Browser%20Automation-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
 [![AWS](https://img.shields.io/badge/AWS-Elastic%20Beanstalk%20%7C%20ECR-FF9900?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
+
+<b><a href="#highlights">Highlights</a> &nbsp;·&nbsp; <a href="#architecture">Architecture</a> &nbsp;·&nbsp; <a href="#linkedin-automation">LinkedIn automation</a> &nbsp;·&nbsp; <a href="#gmail-candidate-pipeline">Gmail pipeline</a> &nbsp;·&nbsp; <a href="#remote-chromium-with-novnc">noVNC browser</a> &nbsp;·&nbsp; <a href="#getting-started">Getting started</a> &nbsp;·&nbsp; <a href="#ci-and-image-delivery">CI/CD</a> &nbsp;·&nbsp; <a href="#roadmap">Roadmap</a></b>
+
+</div>
 
 AirHire evolved from **RecruiterOS** and **HireFlow** into a multi-service Node.js application for automating repetitive recruitment operations. It provides secure administrator onboarding, scheduled LinkedIn content, Google account connectivity, Gmail-based candidate screening, and a candidate qualification pipeline.
 
